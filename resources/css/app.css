@@ -1,0 +1,36 @@
+@import 'tailwindcss';
+
+@source '../views/**/*.blade.php';
+@source '../js/**/*.js';
+
+/* Palet dari logo madrasah: biru laut + kuning matahari. */
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+    --color-brand-50: #edf5fc;
+    --color-brand-100: #dcecf9;
+    --color-brand-200: #b9d8f4;
+    --color-brand-300: #89bdec;
+    --color-brand-400: #509ee2;
+    --color-brand-500: #2383d7;
+    --color-brand-600: #1d6baf;
+    --color-brand-700: #185891;
+    --color-brand-800: #134572;
+    --color-brand-900: #0e3558;
+    --color-brand-950: #092339;
+
+    --color-sun-300: #ffe066;
+    --color-sun-400: #f9d238;
+    --color-sun-500: #f2c200;
+    --color-sun-600: #cfa400;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-slate-50 font-sans text-slate-800 antialiased;
+    }
+}

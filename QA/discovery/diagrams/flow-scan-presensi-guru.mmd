@@ -1,0 +1,15 @@
+flowchart TD
+  A[Admin login] --> B[PG-010 Scan Presensi Guru & Tendik]
+  B --> C{Metode input}
+  C -->|Kamera| D[Mulai Kamera - fungsi scan Unknown]
+  C -->|Manual/USB| E[Input kode lalu Kirim - submit Unknown]
+  D --> F{QR/kode valid? Unknown}
+  E --> F
+  F -->|Ya| G[Presensi guru tercatat - Inferred]
+  F -->|Tidak| H[Error/ditolak - Unknown]
+  G --> I[PG-012 Rekap Presensi Guru & Tendik]
+  I --> J[Ekspor CSV - Unknown]
+
+  K[Guru] --> L[PG-019 Kartu QR Guru]
+  L --> M[PG-021 Cetak Kartu Guru]
+  L -. QR dipakai saat scan .-> D

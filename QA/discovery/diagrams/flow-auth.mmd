@@ -1,0 +1,12 @@
+flowchart TD
+  A[Pengunjung buka / PG-001] --> B[Klik Masuk SIAKAD]
+  B --> C[/dashboard redirect]
+  C --> D[PG-002 Form Login]
+  D --> E{Kredensial valid?}
+  E -->|Ya - Verified| F[Masuk /dashboard PG-003 sesuai role]
+  E -->|Tidak - Unknown perilaku detail| G[Tetap di login / tampil error]
+  F --> H{Role}
+  H -->|Admin| I[Menu admin penuh]
+  H -->|Guru| J[Menu guru]
+  H -->|Murid| K[Menu murid self-service]
+  F --> L[Sign out - Observed tombol, efek Unknown]

@@ -1,0 +1,45 @@
+flowchart LR
+  subgraph PUBLIC[Public]
+    L[PG-001 Landing /] --> LG[PG-002 Login /dashboard/login]
+  end
+  LG -->|login sukses| D[PG-003 Dashboard /dashboard]
+
+  subgraph ADMIN[Admin - R-002]
+    D --> G[PG-004 Nilai]
+    D --> C[PG-005 Kalender Akademik]
+    D --> S[PG-006 Jadwal Pelajaran]
+    D --> LS[PG-007 Pertemuan]
+    LS --> LSF[PG-008 Filter Hari Ini]
+    LS --> LSD[PG-009 Detail Pertemuan /lesson-sessions/{id}]
+    D --> SC[PG-010 Scan Presensi Guru]
+    D --> AS[PG-011 Presensi Siswa]
+    D --> AT[PG-012 Presensi Guru & Tendik]
+    D --> AL[PG-013 Surat Izin & Sakit]
+    AL --> PL[PG-022 Cetak Surat]
+  end
+
+  subgraph GURU[Guru - R-003]
+    D2[Dashboard Guru] --> G
+    D2 --> C
+    D2 --> S
+    D2 --> LS
+    D2 --> AS
+    D2 --> TQG[PG-019 Kartu QR Guru]
+    TQG --> PCG[PG-021 Cetak Kartu Guru]
+  end
+
+  subgraph MURID[Murid - R-004]
+    D3[Dashboard Murid] --> MS[PG-014 Jadwal Saya]
+    D3 --> MG[PG-015 Nilai Saya]
+    D3 --> MA[PG-016 Presensi Saya]
+    D3 --> ML[PG-017 Surat Izin Saya]
+    D3 --> TQM[PG-018 Kartu QR Murid]
+    TQM --> PCM[PG-020 Cetak Kartu Murid]
+  end
+
+  classDef pub fill:#eef7ff,stroke:#3b82f6;
+  classDef admin fill:#fff7ed,stroke:#f97316;
+  classDef guru fill:#f0fdf4,stroke:#22c55e;
+  classDef murid fill:#fdf4ff,stroke:#a855f7;
+  class L,LG pub;
+  class G,C,S,LS,LSF,LSD,SC,AS,AT,AL,PL admin;

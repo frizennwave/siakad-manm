@@ -1,0 +1,2344 @@
+{
+  "generated_at": "2026-12-09T07:21:29.102Z",
+  "base_url": "http://localhost",
+  "role": "ADMIN",
+  "method": "Playwright read-only crawler (link traversal, tanpa submit form)",
+  "max_pages": 40,
+  "skip_patterns": [
+    "logout",
+    "keluar",
+    "delete",
+    "hapus",
+    "destroy",
+    "remove"
+  ],
+  "unvisited_in_queue": [],
+  "pages": [
+    {
+      "page_id": "P001",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard",
+      "redirected": false,
+      "title": "Beranda - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Beranda",
+        "H2: Selamat siang, Administrator",
+        "H2: Presensi Siswa 7 Hari Terakhir",
+        "H2: Surat Izin/Sakit Menunggu Verifikasi",
+        "H3: Tidak ada surat yang menunggu"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Pertemuan hari ini",
+          "href": "http://localhost/dashboard/lesson-sessions?filters%5Btoday%5D%5BisActive%5D=1"
+        },
+        {
+          "text": "Scan presensi guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Verifikasi surat izin",
+          "href": "http://localhost/dashboard/absence-letters"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [],
+      "tables": [
+        {
+          "headers": [
+            "DIAJUKAN",
+            "SISWA",
+            "JENIS",
+            "ALASAN"
+          ],
+          "row_count": 0
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P001_ADMIN_dashboard.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P002",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/grades",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/grades",
+      "redirected": false,
+      "title": "Nilai - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Nilai"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/grades#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Ekspor CSV",
+        "Tambah Nilai",
+        "0",
+        "NILAI",
+        "Budi",
+        "260001",
+        "Matematika",
+        "X-A",
+        "UAS",
+        "UAS",
+        "92.00",
+        "Edit",
+        "Delete",
+        "Budi",
+        "260001",
+        "Matematika",
+        "X-A",
+        "UTS",
+        "UTS",
+        "88.00",
+        "Edit",
+        "Delete",
+        "Budi",
+        "260001",
+        "Matematika",
+        "X-A",
+        "Tugas",
+        "Tugas 2",
+        "90.00",
+        "Edit",
+        "Delete",
+        "Budi",
+        "260001",
+        "Matematika",
+        "X-A",
+        "Tugas",
+        "Tugas 1",
+        "85.00",
+        "Edit",
+        "Delete"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "",
+            "SISWA",
+            "NIS",
+            "MATA PELAJARAN",
+            "KELAS",
+            "JENIS",
+            "PENILAIAN",
+            "NILAI",
+            ""
+          ],
+          "row_count": 4
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P002_ADMIN_dashboard-grades.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P003",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/school-calendars",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/school-calendars",
+      "redirected": false,
+      "title": "Kalender Akademik - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Kalender Akademik"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/school-calendars#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Tambah Hari Libur",
+        "0",
+        "TANGGAL",
+        "TAHUN AJARAN",
+        "17 Aug 2026",
+        "Hari Kemerdekaan Republik Indonesia",
+        "Libur Nasional",
+        "2026/2027",
+        "Edit",
+        "Delete",
+        "25 Sep 2026",
+        "Libur Khusus Sekolah",
+        "Libur Sekolah",
+        "2026/2027",
+        "Edit",
+        "Delete"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "",
+            "TANGGAL",
+            "NAMA",
+            "JENIS",
+            "TAHUN AJARAN",
+            ""
+          ],
+          "row_count": 2
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P003_ADMIN_dashboard-school-calendars.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P004",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/schedules",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/schedules",
+      "redirected": false,
+      "title": "Jadwal Pelajaran - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Jadwal Pelajaran"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/schedules#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Tambah Jadwal",
+        "0",
+        "HARI",
+        "JAM",
+        "Senin",
+        "07:00 - 07:45",
+        "Matematika",
+        "X-A",
+        "Guru A",
+        "Semester 1",
+        "Edit",
+        "Delete",
+        "Senin",
+        "08:30 - 09:15",
+        "Matematika",
+        "X-A",
+        "Guru A",
+        "Semester 1",
+        "Edit",
+        "Delete",
+        "Senin",
+        "07:45 - 08:30",
+        "Bahasa Indonesia",
+        "X-A",
+        "Guru B",
+        "Semester 1",
+        "Edit",
+        "Delete",
+        "Selasa",
+        "07:00 - 08:30",
+        "Matematika",
+        "XI IPA-1",
+        "Guru B",
+        "Semester 1",
+        "Edit",
+        "Delete",
+        "Rabu",
+        "09:00 - 10:30",
+        "Fisika",
+        "XI IPA-1"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "",
+            "HARI",
+            "JAM",
+            "MATA PELAJARAN",
+            "KELAS",
+            "GURU",
+            "SEMESTER",
+            ""
+          ],
+          "row_count": 5
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P004_ADMIN_dashboard-schedules.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P005",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/lesson-sessions",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/lesson-sessions",
+      "redirected": false,
+      "title": "Pertemuan - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Pertemuan"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/lesson-sessions#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "22 Sep 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/3"
+        },
+        {
+          "text": "07:00 - 08:30",
+          "href": "http://localhost/dashboard/lesson-sessions/3"
+        },
+        {
+          "text": "Matematika",
+          "href": "http://localhost/dashboard/lesson-sessions/3"
+        },
+        {
+          "text": "XI IPA-1",
+          "href": "http://localhost/dashboard/lesson-sessions/3"
+        },
+        {
+          "text": "Guru B",
+          "href": "http://localhost/dashboard/lesson-sessions/3"
+        },
+        {
+          "text": "Selesai",
+          "href": "http://localhost/dashboard/lesson-sessions/3"
+        },
+        {
+          "text": "1 siswa",
+          "href": "http://localhost/dashboard/lesson-sessions/3"
+        },
+        {
+          "text": "Detail",
+          "href": "http://localhost/dashboard/lesson-sessions/3"
+        },
+        {
+          "text": "21 Sep 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "08:30 - 09:15",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "Matematika",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "X-A",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "Guru A",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "Selesai",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "1 siswa",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "Detail",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "21 Sep 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "07:00 - 07:45",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "Matematika",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "X-A",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "Guru A",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "Selesai",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "2 siswa",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "Detail",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Generate Pertemuan",
+        "0",
+        "TANGGAL"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "TANGGAL",
+            "JAM",
+            "MATA PELAJARAN",
+            "KELAS",
+            "GURU",
+            "STATUS",
+            "PRESENSI",
+            ""
+          ],
+          "row_count": 3
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P005_ADMIN_dashboard-lesson-sessions.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P006",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/scan-teacher-attendance",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/scan-teacher-attendance",
+      "redirected": false,
+      "title": "Scan Presensi Guru & Tendik - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Scan Presensi Guru & Tendik",
+        "H2: Presensi tanggal Wednesday, 09 December 2026",
+        "H2: Ringkasan",
+        "H2: Riwayat Scan"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/scan-teacher-attendance#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        },
+        {
+          "form_index": 2,
+          "id": null,
+          "method": "GET",
+          "action": null,
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": null,
+              "id": null,
+              "label": "Input manual / alat scan USB, lalu Enter",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": "Input manual / alat scan USB, lalu Enter"
+            }
+          ],
+          "buttons": [
+            "Kirim"
+          ]
+        }
+      ],
+      "buttons": [
+        "Mulai Kamera",
+        "Kirim"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P006_ADMIN_dashboard-scan-teacher-attendance.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P007",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/attendances",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/attendances",
+      "redirected": false,
+      "title": "Presensi Siswa - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Presensi Siswa"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/attendances#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Ekspor CSV",
+        "0",
+        "TANGGAL",
+        "22 Sep 2026",
+        "Andi",
+        "260003",
+        "XI IPA-1",
+        "Matematika",
+        "Hadir",
+        "14:11",
+        "Edit",
+        "Delete",
+        "21 Sep 2026",
+        "Budi",
+        "260001",
+        "X-A",
+        "Matematika",
+        "Hadir",
+        "14:11",
+        "Edit",
+        "Delete",
+        "21 Sep 2026",
+        "Siti",
+        "260002",
+        "X-A",
+        "Matematika",
+        "Sakit",
+        "-",
+        "Edit",
+        "Delete",
+        "21 Sep 2026",
+        "Budi",
+        "260001",
+        "X-A",
+        "Matematika",
+        "Hadir",
+        "14:11",
+        "Edit",
+        "Delete"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "",
+            "TANGGAL",
+            "SISWA",
+            "NIS",
+            "KELAS",
+            "MATA PELAJARAN",
+            "STATUS",
+            "WAKTU SCAN",
+            ""
+          ],
+          "row_count": 4
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P007_ADMIN_dashboard-attendances.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P008",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/teacher-attendances",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/teacher-attendances",
+      "redirected": false,
+      "title": "Presensi Guru & Tendik - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Presensi Guru & Tendik"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/teacher-attendances#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Ekspor CSV",
+        "0",
+        "TANGGAL"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "TANGGAL",
+            "NAMA",
+            "JABATAN",
+            "JAM MASUK",
+            "STATUS"
+          ],
+          "row_count": 3
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P008_ADMIN_dashboard-teacher-attendances.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P009",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/absence-letters",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/absence-letters",
+      "redirected": false,
+      "title": "Surat Izin & Sakit - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Surat Izin & Sakit"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/absence-letters#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Cetak",
+          "href": "http://localhost/dashboard/print/letters/1"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Tambah Surat",
+        "0",
+        "DIAJUKAN",
+        "Delete"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "",
+            "DIAJUKAN",
+            "SISWA",
+            "NIS",
+            "JENIS",
+            "ALASAN",
+            "STATUS",
+            ""
+          ],
+          "row_count": 1
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P009_ADMIN_dashboard-absence-letters.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P010",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/lesson-sessions?filters%5Btoday%5D%5BisActive%5D=1",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/lesson-sessions?filters[today][isActive]=true",
+      "redirected": true,
+      "title": "Pertemuan - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Pertemuan",
+        "H2: No Pertemuan"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/lesson-sessions?filters[today][isActive]=true#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Generate Pertemuan",
+        "1",
+        "Remove filter",
+        "TANGGAL"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "TANGGAL",
+            "JAM",
+            "MATA PELAJARAN",
+            "KELAS",
+            "GURU",
+            "STATUS",
+            "PRESENSI"
+          ],
+          "row_count": 0
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P010_ADMIN_dashboard-lesson-sessions.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P011",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/lesson-sessions/3",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/lesson-sessions/3",
+      "redirected": false,
+      "title": "Matematika — XI IPA-1 · 22 September 2026 - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Matematika — XI IPA-1 · 22 September 2026",
+        "H2: Presensi Siswa"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Matematika — XI IPA-1 · 22 September 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/3"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/lesson-sessions/3#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Matematika — XI IPA-1 · 22 September 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/3"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Presensi Siswa",
+        "Nilai",
+        "Buat Daftar Hadir",
+        "Ekspor CSV",
+        "0"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "SISWA",
+            "NIS",
+            "STATUS",
+            "WAKTU SCAN",
+            "SURAT"
+          ],
+          "row_count": 1
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P011_ADMIN_dashboard-lesson-sessions-3.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P012",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/lesson-sessions/2",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/lesson-sessions/2",
+      "redirected": false,
+      "title": "Matematika — X-A · 21 September 2026 - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Matematika — X-A · 21 September 2026",
+        "H2: Presensi Siswa"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Matematika — X-A · 21 September 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/lesson-sessions/2#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Matematika — X-A · 21 September 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Presensi Siswa",
+        "Nilai",
+        "Buat Daftar Hadir",
+        "Ekspor CSV",
+        "0"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "SISWA",
+            "NIS",
+            "STATUS",
+            "WAKTU SCAN",
+            "SURAT"
+          ],
+          "row_count": 1
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P012_ADMIN_dashboard-lesson-sessions-2.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P013",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/lesson-sessions/1",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/lesson-sessions/1",
+      "redirected": false,
+      "title": "Matematika — X-A · 21 September 2026 - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Matematika — X-A · 21 September 2026",
+        "H2: Presensi Siswa"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Matematika — X-A · 21 September 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/lesson-sessions/1#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Matematika — X-A · 21 September 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Presensi Siswa",
+        "Nilai",
+        "Buat Daftar Hadir",
+        "Ekspor CSV",
+        "0"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "SISWA",
+            "NIS",
+            "STATUS",
+            "WAKTU SCAN",
+            "SURAT"
+          ],
+          "row_count": 2
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P013_ADMIN_dashboard-lesson-sessions-1.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P014",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/print/letters/1",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/print/letters/1",
+      "redirected": false,
+      "title": "Surat Sakit — Siti — MA Nur Muhammad",
+      "headings": [],
+      "navigation": [],
+      "links": [],
+      "forms": [],
+      "buttons": [
+        "Cetak"
+      ],
+      "tables": [
+        {
+          "headers": [],
+          "row_count": 3
+        },
+        {
+          "headers": [],
+          "row_count": 4
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P014_ADMIN_dashboard-print-letters-1.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P015",
+      "role": "ADMIN",
+      "requested_url": "http://localhost/dashboard/lesson-sessions?filters[today][isActive]=true",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/lesson-sessions?filters[today][isActive]=true",
+      "redirected": false,
+      "title": "Pertemuan - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Pertemuan",
+        "H2: No Pertemuan"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/lesson-sessions?filters[today][isActive]=true#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Scan Presensi Guru",
+          "href": "http://localhost/dashboard/scan-teacher-attendance"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Presensi Guru & Tendik",
+          "href": "http://localhost/dashboard/teacher-attendances"
+        },
+        {
+          "text": "Surat Izin & Sakit",
+          "href": "http://localhost/dashboard/absence-letters"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Generate Pertemuan",
+        "1",
+        "Remove filter",
+        "TANGGAL"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "TANGGAL",
+            "JAM",
+            "MATA PELAJARAN",
+            "KELAS",
+            "GURU",
+            "STATUS",
+            "PRESENSI"
+          ],
+          "row_count": 0
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P015_ADMIN_dashboard-lesson-sessions.png",
+      "console_errors": [],
+      "failed_requests": []
+    }
+  ]
+}

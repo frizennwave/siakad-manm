@@ -7,15 +7,22 @@ use App\Filament\Dashboard\Resources\Students\Pages\ViewStudent;
 use App\Filament\Dashboard\Resources\Students\RelationManagers\EnrollmentsRelationManager;
 use App\Models\Student;
 use BackedEnum;
+use App\Services\QrTokenService;
+use Filament\Actions\Action;
+use Filament\Actions\BulkAction;
 use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
+use Filament\Forms\Components\Select;
+use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
+use Filament\Notifications\Notification;
 use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\Rule;
 use Override;
@@ -65,7 +72,18 @@ class StudentResource extends Resource
                 TextInput::make('nis')
                     ->label('NIS')
                     ->required()
-                    ->maxLength(20),
+                    ->unique('students', 'nis', ignoreRecord: true)
+                    ->maxLength(30),
+                Select::make('gender')
+                    ->label('Jenis Kelamin')
+                    ->options([
+                        'laki-laki' => 'Laki-Laki',
+                        'perempuan' => 'Perempuan',
+                    ]),
+                Textarea::make('address')
+                    ->label('Alamat')
+                    ->rows(3)
+                    ->columnSpanFull(),
             ]);
     }
 
@@ -108,6 +126,23 @@ class StudentResource extends Resource
                 //
             ])
             ->recordActions([
+                Action::make('card')
+                    ->label('Kartu QR')
+                    ->icon('heroicon-o-qr-code')
+                    ->color('gray')
+                    ->url(fn (Student $record): string => route('cards.students', ['ids' => $record->getKey()]))
+                    ->openUrlInNewTab(),
+                Action::make('regenerateQr')
+                    ->label('Reset QR')
+                    ->icon('heroicon-o-arrow-path')
+                    ->color('warning')
+                    ->requiresConfirmation()
+                    ->modalDescription('QR lama tidak akan berlaku lagi. Kartu siswa perlu dicetak ulang.')
+                    ->action(function (Student $record): void {
+                        app(QrTokenService::class)->regenerateForStudent($record);
+
+                        Notification::make()->success()->title('QR siswa berhasil direset')->send();
+                    }),
                 EditAction::make()
                     ->using(function (Student $record, array $data): Student {
                         return DB::transaction(function () use ($record, $data): Student {
@@ -123,6 +158,8 @@ class StudentResource extends Resource
 
                             $record->update([
                                 'nis' => $data['nis'],
+                                'gender' => $data['gender'] ?? null,
+                                'address' => $data['address'] ?? null,
                             ]);
 
                             if ($emailChanged) {
@@ -140,6 +177,12 @@ class StudentResource extends Resource
             ])
             ->toolbarActions([
                 BulkActionGroup::make([
+                    BulkAction::make('printCards')
+                        ->label('Cetak Kartu QR')
+                        ->icon('heroicon-o-printer')
+                        ->action(fn (Collection $records) => redirect()->route('cards.students', [
+                            'ids' => $records->pluck('id')->implode(','),
+                        ])),
                     DeleteBulkAction::make(),
                 ]),
             ]);

@@ -1,0 +1,17 @@
+flowchart TD
+  A[Admin kelola Jadwal PG-006] --> B[Generate Pertemuan PG-007 - aksi Unknown]
+  B --> C[Daftar Pertemuan PG-007/PG-008]
+  C --> D[Buka Detail Pertemuan PG-009]
+  D --> E[Tab Presensi Siswa]
+  D --> F[Tab Nilai - isi/aksi Unknown]
+  E --> G[Tandai/lihat status presensi - mutasi Unknown]
+  E --> H[Buat Daftar Hadir - output Unknown]
+  E --> I[Ekspor CSV - hasil Unknown]
+  D --> J[Rekap Presensi Siswa PG-011]
+  D --> K[Nilai PG-004]
+  K --> L[Tambah/Edit/Hapus/Ekspor - efek Unknown]
+
+  M[Guru] --> C
+  M --> D
+  N[Murid] --> O[Lihat Presensi Saya PG-016]
+  N --> P[Lihat Nilai Saya PG-015]

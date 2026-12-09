@@ -83,7 +83,7 @@ class User extends Authenticatable implements FilamentUser, MustVerifyEmail
      */
     public function verifiedAbsenceLetters(): HasMany
     {
-        return $this->hasMany(AbsenceLetter::class);
+        return $this->hasMany(AbsenceLetter::class, 'verified_by');
     }
 
     #[Override]

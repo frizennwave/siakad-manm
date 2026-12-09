@@ -1,0 +1,54 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+/* Tailwind perlu tahu di mana kelas utilitas kita dipakai. */
+@source '../../../../app/Filament/Dashboard/**/*';
+@source '../../../../resources/views/filament/dashboard/**/*';
+
+/* ---------- Halaman judul & tabel ---------- */
+.fi-header-heading {
+    @apply font-extrabold tracking-tight;
+}
+
+.fi-ta-header-cell {
+    @apply text-xs tracking-wide uppercase;
+}
+
+/* ---------- Brand di sidebar & login ---------- */
+.dark .school-brand__title {
+    @apply text-primary-400;
+}
+
+/* Halaman login memakai layout sederhana: logo di tengah, teks diganti blok .login-intro. */
+.fi-simple-layout {
+    background:
+        radial-gradient(60rem 30rem at 10% -10%, rgb(112 192 240 / 0.35), transparent 60%),
+        radial-gradient(50rem 28rem at 100% 110%, rgb(242 194 0 / 0.22), transparent 60%),
+        #f3f7fc;
+}
+
+.dark .fi-simple-layout {
+    background:
+        radial-gradient(60rem 30rem at 10% -10%, rgb(29 107 175 / 0.35), transparent 60%),
+        radial-gradient(50rem 28rem at 100% 110%, rgb(242 194 0 / 0.12), transparent 60%),
+        #0b1622;
+}
+
+.fi-simple-main {
+    @apply rounded-2xl border-t-4 border-t-amber-400 shadow-xl;
+}
+
+.fi-simple-layout .fi-logo {
+    height: auto !important; /* Filament memberi tinggi inline pada pembungkus logo. */
+}
+
+.fi-simple-layout .school-brand {
+    @apply flex-col gap-2 text-center;
+}
+
+.fi-simple-layout .school-brand img {
+    @apply h-24;
+}
+
+.fi-simple-layout .school-brand__text {
+    @apply hidden;
+}

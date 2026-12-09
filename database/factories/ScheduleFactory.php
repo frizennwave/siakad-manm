@@ -39,7 +39,6 @@ class ScheduleFactory extends Factory
 
             'start_time' => $start,
             'end_time' => $end,
-            'room' => fake()->optional()->bothify('R.##'),
         ];
     }
 }
