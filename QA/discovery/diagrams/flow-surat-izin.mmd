@@ -1,0 +1,10 @@
+flowchart TD
+  A[Murid login] --> B[PG-017 Surat Izin Saya]
+  B --> C[Klik Ajukan Surat - form/submit Unknown]
+  C --> D[Pengajuan tersimpan - Inferred]
+  D --> E[Admin lihat PG-013 Surat Izin & Sakit]
+  E --> F{Verifikasi admin}
+  F -->|Setujui/Tolak - aksi Unknown| G[Status surat berubah - Inferred]
+  F -->|Hapus| H[Data terhapus - Unknown]
+  E --> I[PG-022 Cetak Surat - Observed]
+  G --> J[Murid lihat status di PG-017]

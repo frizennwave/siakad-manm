@@ -7,17 +7,24 @@ use App\Filament\Dashboard\Resources\Teachers\Pages\ViewTeacher;
 use App\Filament\Dashboard\Resources\Teachers\RelationManagers\TeachingAssignmentResourceRelationManager;
 use App\Models\Teacher;
 use BackedEnum;
+use App\Services\QrTokenService;
+use Filament\Actions\Action;
+use Filament\Actions\BulkAction;
 use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
+use Filament\Forms\Components\Select;
+use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
+use Filament\Notifications\Notification;
 use Filament\Resources\Resource;
 use Filament\Schemas\Schema;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Columns\ToggleColumn;
 use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\Rule;
 use Override;
@@ -64,10 +71,24 @@ class TeacherResource extends Resource
                     ->required()
                     ->hiddenOn('edit')
                     ->maxLength(255),
+                TextInput::make('nip')
+                    ->label('NIP')
+                    ->unique('teachers', 'nip', ignoreRecord: true)
+                    ->maxLength(30),
                 TextInput::make('position')
                     ->label('Jabatan')
                     ->required()
                     ->maxLength(100),
+                Select::make('gender')
+                    ->label('Jenis Kelamin')
+                    ->options([
+                        'laki-laki' => 'Laki-Laki',
+                        'perempuan' => 'Perempuan',
+                    ]),
+                Textarea::make('address')
+                    ->label('Alamat')
+                    ->rows(3)
+                    ->columnSpanFull(),
                 Toggle::make('status')
                     ->label('Status')
                     ->default(true)
@@ -131,6 +152,23 @@ class TeacherResource extends Resource
                 //
             ])
             ->recordActions([
+                Action::make('card')
+                    ->label('Kartu QR')
+                    ->icon('heroicon-o-qr-code')
+                    ->color('gray')
+                    ->url(fn (Teacher $record): string => route('cards.teachers', ['ids' => $record->getKey()]))
+                    ->openUrlInNewTab(),
+                Action::make('regenerateQr')
+                    ->label('Reset QR')
+                    ->icon('heroicon-o-arrow-path')
+                    ->color('warning')
+                    ->requiresConfirmation()
+                    ->modalDescription('QR lama tidak akan berlaku lagi. Kartu perlu dicetak ulang.')
+                    ->action(function (Teacher $record): void {
+                        app(QrTokenService::class)->regenerateForTeacher($record);
+
+                        Notification::make()->success()->title('QR berhasil direset')->send();
+                    }),
                 EditAction::make()
                     ->using(function (Teacher $record, array $data): Teacher {
                         return DB::transaction(function () use ($record, $data): Teacher {
@@ -145,7 +183,10 @@ class TeacherResource extends Resource
                             ]);
 
                             $record->update([
+                                'nip' => $data['nip'] ?: null,
                                 'position' => $data['position'],
+                                'gender' => $data['gender'] ?? null,
+                                'address' => $data['address'] ?? null,
                                 'status' => $data['status'],
                             ]);
 
@@ -164,6 +205,12 @@ class TeacherResource extends Resource
             ])
             ->toolbarActions([
                 BulkActionGroup::make([
+                    BulkAction::make('printCards')
+                        ->label('Cetak Kartu QR')
+                        ->icon('heroicon-o-printer')
+                        ->action(fn (Collection $records) => redirect()->route('cards.teachers', [
+                            'ids' => $records->pluck('id')->implode(','),
+                        ])),
                     DeleteBulkAction::make(),
                 ]),
             ]);

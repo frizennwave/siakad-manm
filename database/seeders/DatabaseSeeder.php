@@ -39,6 +39,8 @@ class DatabaseSeeder extends Seeder
             Role::firstOrCreate(['name' => $role, 'guard_name' => 'web']);
         }
 
+        $this->call(RolePermissionSeeder::class);
+
         /*
         |--------------------------------------------------------------------------
         | 1. USERS
@@ -49,7 +51,7 @@ class DatabaseSeeder extends Seeder
             ->admin()
             ->create([
                 'name' => 'Administrator',
-                'email' => 'admin@manmuhammad.sch.id',
+                'email' => 'admin@manurmuhammad.sch.id',
             ]);
 
         /*
@@ -123,7 +125,7 @@ class DatabaseSeeder extends Seeder
                 ->teacher()
                 ->create([
                     'name' => 'Guru A',
-                    'email' => 'guru.a@manmuhammad.sch.id',
+                    'email' => 'guru.a@manurmuhammad.sch.id',
                 ])
                 ->id,
 
@@ -136,7 +138,7 @@ class DatabaseSeeder extends Seeder
                 ->teacher()
                 ->create([
                     'name' => 'Guru B',
-                    'email' => 'guru.b@manmuhammad.sch.id',
+                    'email' => 'guru.b@manurmuhammad.sch.id',
                 ])
                 ->id,
 
@@ -149,7 +151,7 @@ class DatabaseSeeder extends Seeder
                 ->teacher()
                 ->create([
                     'name' => 'Guru C',
-                    'email' => 'guru.c@manmuhammad.sch.id',
+                    'email' => 'guru.c@manurmuhammad.sch.id',
                 ])
                 ->id,
 
@@ -164,7 +166,7 @@ class DatabaseSeeder extends Seeder
                     ->teacher()
                     ->create([
                         'name' => 'Tenaga Kependidikan',
-                        'email' => 'tendik@manmuhammad.sch.id',
+                        'email' => 'tendik@manurmuhammad.sch.id',
                     ])
                     ->id,
 
@@ -231,7 +233,7 @@ class DatabaseSeeder extends Seeder
                 ->student()
                 ->create([
                     'name' => 'Budi',
-                    'email' => 'budi@manmuhammad.sch.id',
+                    'email' => 'budi@manurmuhammad.sch.id',
                 ])
                 ->id,
 
@@ -243,7 +245,7 @@ class DatabaseSeeder extends Seeder
                 ->student()
                 ->create([
                     'name' => 'Siti',
-                    'email' => 'siti@manmuhammad.sch.id',
+                    'email' => 'siti@manurmuhammad.sch.id',
                 ])
                 ->id,
 
@@ -255,7 +257,7 @@ class DatabaseSeeder extends Seeder
                 ->student()
                 ->create([
                     'name' => 'Andi',
-                    'email' => 'andi@manmuhammad.sch.id',
+                    'email' => 'andi@manurmuhammad.sch.id',
                 ])
                 ->id,
 
@@ -267,7 +269,7 @@ class DatabaseSeeder extends Seeder
                 ->student()
                 ->create([
                     'name' => 'Rina',
-                    'email' => 'rina@manmuhammad.sch.id',
+                    'email' => 'rina@manurmuhammad.sch.id',
                 ])
                 ->id,
 

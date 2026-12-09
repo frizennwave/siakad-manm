@@ -20,9 +20,9 @@ class SubjectFactory extends Factory
     public function definition(): array
     {
         return [
-            'code' => strtoupper(fake()->unique()->lexify('SUB###')),
+            'code' => strtoupper(fake()->unique()->bothify('SUB###')),
             'name' => fake()->unique()->words(2, true),
-            'is_active' => true,
+            'status' => true,
         ];
     }
 }

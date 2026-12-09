@@ -40,7 +40,7 @@ class AbsenceLetter extends Model
      */
     public function verifiedBy(): BelongsTo
     {
-        return $this->belongsTo(User::class);
+        return $this->belongsTo(User::class, 'verified_by');
     }
 
     /**

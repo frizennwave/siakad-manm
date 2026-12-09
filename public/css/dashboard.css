@@ -1,0 +1,397 @@
+/* Tema SIAKAD MA Nur Muhammad — biru & kuning dari logo madrasah. */
+
+:root {
+    --brand-blue: #1d6baf;
+    --brand-blue-dark: #134572;
+    --brand-sky: #70c0f0;
+    --brand-yellow: #f2c200;
+}
+
+/* ---------- Kerangka ---------- */
+html:not(.dark) .fi-body {
+    background: #f3f6fa;
+}
+
+.fi-topbar > nav,
+.fi-topbar nav {
+    box-shadow:
+        0 1px 0 rgb(15 23 42 / 0.06),
+        0 4px 12px -8px rgb(15 23 42 / 0.15);
+}
+
+.fi-main {
+    padding-top: 0.5rem;
+}
+
+/* Kartu / seksi lebih halus */
+.fi-section,
+.fi-ta-ctn,
+.fi-wi-stats-overview-stat {
+    border-radius: 0.9rem;
+}
+
+html:not(.dark) .fi-section,
+html:not(.dark) .fi-ta-ctn,
+html:not(.dark) .fi-wi-stats-overview-stat {
+    box-shadow:
+        0 1px 2px rgb(15 23 42 / 0.04),
+        0 6px 18px -12px rgb(15 23 42 / 0.18);
+}
+
+/* Header tabel */
+.fi-ta-header-cell {
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+/* Judul halaman */
+.fi-header-heading {
+    font-weight: 800;
+    letter-spacing: -0.01em;
+}
+
+/* ---------- Brand (sidebar & login) ---------- */
+.school-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    min-width: 0;
+}
+
+.school-brand img {
+    height: 2.75rem;
+    width: auto;
+    flex-shrink: 0;
+}
+
+.school-brand__text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+    min-width: 0;
+}
+
+.school-brand__title {
+    font-weight: 800;
+    font-size: 1.05rem;
+    letter-spacing: 0.06em;
+    color: var(--brand-blue);
+}
+
+.school-brand__sub {
+    font-size: 0.7rem;
+    font-weight: 500;
+    opacity: 0.75;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.dark .school-brand__title {
+    color: var(--brand-sky);
+}
+
+/* ---------- Halaman login ---------- */
+.fi-simple-layout {
+    background:
+        radial-gradient(
+            60rem 30rem at 10% -10%,
+            rgb(112 192 240 / 0.35),
+            transparent 60%
+        ),
+        radial-gradient(
+            50rem 28rem at 100% 110%,
+            rgb(242 194 0 / 0.22),
+            transparent 60%
+        ),
+        #f3f7fc;
+}
+
+.dark .fi-simple-layout {
+    background:
+        radial-gradient(
+            60rem 30rem at 10% -10%,
+            rgb(29 107 175 / 0.35),
+            transparent 60%
+        ),
+        radial-gradient(
+            50rem 28rem at 100% 110%,
+            rgb(242 194 0 / 0.12),
+            transparent 60%
+        ),
+        #0b1622;
+}
+
+.fi-simple-main {
+    border-radius: 1.25rem;
+    box-shadow: 0 20px 45px -20px rgb(19 69 114 / 0.45);
+}
+
+.fi-simple-layout .fi-logo {
+    height: auto !important;
+}
+
+.fi-simple-layout .school-brand {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+}
+
+.fi-simple-layout .school-brand img {
+    height: 6rem;
+}
+
+.fi-simple-layout .school-brand__text {
+    display: none; /* teks diganti blok .login-intro */
+}
+
+.login-intro {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.login-intro__title {
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    color: var(--brand-blue);
+}
+
+.dark .login-intro__title {
+    color: var(--brand-sky);
+}
+
+.login-intro__sub {
+    margin-top: 0.25rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    opacity: 0.7;
+}
+
+/* ---------- Widget sambutan ---------- */
+.welcome-card {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.5rem 1.75rem;
+    border-radius: 1rem;
+    color: #fff;
+    background:
+        radial-gradient(
+            28rem 14rem at 100% 0%,
+            rgb(242 194 0 / 0.35),
+            transparent 65%
+        ),
+        linear-gradient(
+            120deg,
+            var(--brand-blue-dark),
+            var(--brand-blue) 60%,
+            #2f86cf
+        );
+    box-shadow: 0 18px 40px -22px rgb(19 69 114 / 0.8);
+}
+
+.welcome-card__logo {
+    height: 5.5rem;
+    width: auto;
+    flex-shrink: 0;
+    filter: drop-shadow(0 6px 12px rgb(0 0 0 / 0.25));
+}
+
+.welcome-card__kicker {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    opacity: 0.8;
+}
+
+.welcome-card__title {
+    margin-top: 0.15rem;
+    font-size: 1.6rem;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.welcome-card__sub {
+    margin-top: 0.25rem;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+.welcome-card__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+.welcome-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.45rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #fff;
+    background: rgb(255 255 255 / 0.16);
+    border: 1px solid rgb(255 255 255 / 0.3);
+    text-decoration: none;
+    transition: background 0.15s ease;
+}
+
+.welcome-link:hover {
+    background: rgb(255 255 255 / 0.28);
+}
+
+.welcome-link__badge {
+    min-width: 1.4rem;
+    padding: 0 0.4rem;
+    border-radius: 999px;
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: #1a1a1a;
+    background: var(--brand-yellow);
+}
+
+@media (max-width: 640px) {
+    .welcome-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .welcome-card__logo {
+        height: 4rem;
+    }
+
+    .welcome-card__title {
+        font-size: 1.3rem;
+    }
+}
+
+/* ---------- Halaman scan ---------- */
+.scan-grid {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    align-items: start;
+}
+
+.scan-stack {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.scan-reader {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    border-radius: 0.9rem;
+    overflow: hidden;
+}
+
+.scan-controls {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    justify-content: center;
+}
+
+.scan-error {
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+    color: #dc2626;
+    text-align: center;
+}
+
+.scan-manual {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+}
+
+.scan-manual > div {
+    flex: 1;
+}
+
+.scan-banner {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    padding: 1rem 1.25rem;
+    border-radius: 0.9rem;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #fff;
+}
+
+.scan-banner small {
+    display: block;
+    margin-top: 0.1rem;
+    font-weight: 500;
+    font-size: 0.75rem;
+    opacity: 0.85;
+}
+
+.scan-banner--success {
+    background: linear-gradient(120deg, #15803d, #22a559);
+}
+.scan-banner--duplicate {
+    background: linear-gradient(120deg, #b45309, #d98a0b);
+}
+.scan-banner--error {
+    background: linear-gradient(120deg, #b91c1c, #dc3b3b);
+}
+
+.scan-banner--idle {
+    background: transparent;
+    color: inherit;
+    border: 2px dashed rgb(100 116 139 / 0.4);
+    font-weight: 500;
+    font-size: 0.95rem;
+    opacity: 0.7;
+}
+
+.scan-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+    gap: 1rem;
+}
+
+.scan-summary__value {
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--brand-blue);
+}
+
+.dark .scan-summary__value {
+    color: var(--brand-sky);
+}
+
+.scan-summary__label {
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+.scan-log {
+    display: flex;
+    gap: 0.75rem;
+    padding: 0.45rem 0;
+    font-size: 0.9rem;
+    align-items: baseline;
+    border-bottom: 1px solid rgb(100 116 139 / 0.15);
+}
+
+.scan-log:last-child {
+    border-bottom: 0;
+}
+
+.scan-log__time {
+    opacity: 0.6;
+    font-variant-numeric: tabular-nums;
+}

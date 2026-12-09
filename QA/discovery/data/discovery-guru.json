@@ -1,0 +1,1566 @@
+{
+  "generated_at": "2026-12-09T07:21:44.196Z",
+  "base_url": "http://localhost",
+  "role": "GURU",
+  "method": "Playwright read-only crawler (link traversal, tanpa submit form)",
+  "max_pages": 40,
+  "skip_patterns": [
+    "logout",
+    "keluar",
+    "delete",
+    "hapus",
+    "destroy",
+    "remove"
+  ],
+  "unvisited_in_queue": [],
+  "pages": [
+    {
+      "page_id": "P001",
+      "role": "GURU",
+      "requested_url": "http://localhost/dashboard",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard",
+      "redirected": false,
+      "title": "Beranda - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Beranda",
+        "H2: Selamat siang, Guru A",
+        "H2: Pertemuan Hari Ini",
+        "H3: Tidak ada pertemuan hari ini",
+        "H2: Presensi Siswa di Kelas Saya (7 Hari Terakhir)"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        },
+        {
+          "text": "Pertemuan hari ini",
+          "href": "http://localhost/dashboard/lesson-sessions?filters%5Btoday%5D%5BisActive%5D=1"
+        },
+        {
+          "text": "Jadwal mengajar",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Kartu QR saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [],
+      "tables": [
+        {
+          "headers": [
+            "JAM",
+            "MATA PELAJARAN",
+            "KELAS",
+            "HADIR",
+            "STATUS"
+          ],
+          "row_count": 0
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P001_GURU_dashboard.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P002",
+      "role": "GURU",
+      "requested_url": "http://localhost/dashboard/grades",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/grades",
+      "redirected": false,
+      "title": "Nilai - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Nilai"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/grades#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Ekspor CSV",
+        "Tambah Nilai",
+        "0",
+        "NILAI",
+        "Budi",
+        "260001",
+        "Matematika",
+        "X-A",
+        "UAS",
+        "UAS",
+        "92.00",
+        "Edit",
+        "Delete",
+        "Budi",
+        "260001",
+        "Matematika",
+        "X-A",
+        "UTS",
+        "UTS",
+        "88.00",
+        "Edit",
+        "Delete",
+        "Budi",
+        "260001",
+        "Matematika",
+        "X-A",
+        "Tugas",
+        "Tugas 2",
+        "90.00",
+        "Edit",
+        "Delete",
+        "Budi",
+        "260001",
+        "Matematika",
+        "X-A",
+        "Tugas",
+        "Tugas 1",
+        "85.00",
+        "Edit",
+        "Delete"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "",
+            "SISWA",
+            "NIS",
+            "MATA PELAJARAN",
+            "KELAS",
+            "JENIS",
+            "PENILAIAN",
+            "NILAI",
+            ""
+          ],
+          "row_count": 4
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P002_GURU_dashboard-grades.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P003",
+      "role": "GURU",
+      "requested_url": "http://localhost/dashboard/school-calendars",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/school-calendars",
+      "redirected": false,
+      "title": "Kalender Akademik - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Kalender Akademik"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/school-calendars#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "0",
+        "TANGGAL",
+        "TAHUN AJARAN"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "TANGGAL",
+            "NAMA",
+            "JENIS",
+            "TAHUN AJARAN"
+          ],
+          "row_count": 2
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P003_GURU_dashboard-school-calendars.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P004",
+      "role": "GURU",
+      "requested_url": "http://localhost/dashboard/schedules",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/schedules",
+      "redirected": false,
+      "title": "Jadwal Pelajaran - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Jadwal Pelajaran"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/schedules#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "0",
+        "HARI",
+        "JAM"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "HARI",
+            "JAM",
+            "MATA PELAJARAN",
+            "KELAS",
+            "GURU",
+            "SEMESTER"
+          ],
+          "row_count": 2
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P004_GURU_dashboard-schedules.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P005",
+      "role": "GURU",
+      "requested_url": "http://localhost/dashboard/lesson-sessions",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/lesson-sessions",
+      "redirected": false,
+      "title": "Pertemuan - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Pertemuan"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/lesson-sessions#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "21 Sep 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "08:30 - 09:15",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "Matematika",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "X-A",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "Guru A",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "Selesai",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "1 siswa",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "Detail",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        },
+        {
+          "text": "21 Sep 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "07:00 - 07:45",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "Matematika",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "X-A",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "Guru A",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "Selesai",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "2 siswa",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        },
+        {
+          "text": "Detail",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "0",
+        "TANGGAL"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "TANGGAL",
+            "JAM",
+            "MATA PELAJARAN",
+            "KELAS",
+            "GURU",
+            "STATUS",
+            "PRESENSI",
+            ""
+          ],
+          "row_count": 2
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P005_GURU_dashboard-lesson-sessions.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P006",
+      "role": "GURU",
+      "requested_url": "http://localhost/dashboard/attendances",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/attendances",
+      "redirected": false,
+      "title": "Presensi Siswa - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Presensi Siswa"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/attendances#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Ekspor CSV",
+        "0",
+        "TANGGAL"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "TANGGAL",
+            "SISWA",
+            "NIS",
+            "KELAS",
+            "MATA PELAJARAN",
+            "STATUS",
+            "WAKTU SCAN"
+          ],
+          "row_count": 3
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P006_GURU_dashboard-attendances.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P007",
+      "role": "GURU",
+      "requested_url": "http://localhost/dashboard/teacher-qr-card",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/teacher-qr-card",
+      "redirected": false,
+      "title": "Kartu QR Saya - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Kartu QR Saya"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        },
+        {
+          "text": "Cetak Kartu",
+          "href": "http://localhost/dashboard/print/cards/teachers?ids=1"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/teacher-qr-card#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        },
+        {
+          "text": "Cetak Kartu",
+          "href": "http://localhost/dashboard/print/cards/teachers?ids=1"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P007_GURU_dashboard-teacher-qr-card.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P008",
+      "role": "GURU",
+      "requested_url": "http://localhost/dashboard/lesson-sessions?filters%5Btoday%5D%5BisActive%5D=1",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/lesson-sessions?filters[today][isActive]=true",
+      "redirected": true,
+      "title": "Pertemuan - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Pertemuan",
+        "H2: No Pertemuan"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/lesson-sessions?filters[today][isActive]=true#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "1",
+        "Remove filter",
+        "TANGGAL"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "TANGGAL",
+            "JAM",
+            "MATA PELAJARAN",
+            "KELAS",
+            "GURU",
+            "STATUS",
+            "PRESENSI"
+          ],
+          "row_count": 0
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P008_GURU_dashboard-lesson-sessions.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P009",
+      "role": "GURU",
+      "requested_url": "http://localhost/dashboard/lesson-sessions/2",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/lesson-sessions/2",
+      "redirected": false,
+      "title": "Matematika — X-A · 21 September 2026 - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Matematika — X-A · 21 September 2026",
+        "H2: Presensi Siswa"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Matematika — X-A · 21 September 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/lesson-sessions/2#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Matematika — X-A · 21 September 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/2"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Presensi Siswa",
+        "Nilai",
+        "Buat Daftar Hadir",
+        "Ekspor CSV",
+        "0"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "SISWA",
+            "NIS",
+            "STATUS",
+            "WAKTU SCAN",
+            "SURAT"
+          ],
+          "row_count": 1
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P009_GURU_dashboard-lesson-sessions-2.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P010",
+      "role": "GURU",
+      "requested_url": "http://localhost/dashboard/lesson-sessions/1",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/lesson-sessions/1",
+      "redirected": false,
+      "title": "Matematika — X-A · 21 September 2026 - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Matematika — X-A · 21 September 2026",
+        "H2: Presensi Siswa"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Matematika — X-A · 21 September 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/lesson-sessions/1#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Matematika — X-A · 21 September 2026",
+          "href": "http://localhost/dashboard/lesson-sessions/1"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Presensi Siswa",
+        "Nilai",
+        "Buat Daftar Hadir",
+        "Ekspor CSV",
+        "0"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "SISWA",
+            "NIS",
+            "STATUS",
+            "WAKTU SCAN",
+            "SURAT"
+          ],
+          "row_count": 2
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P010_GURU_dashboard-lesson-sessions-1.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P011",
+      "role": "GURU",
+      "requested_url": "http://localhost/dashboard/print/cards/teachers?ids=1",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/print/cards/teachers?ids=1",
+      "redirected": false,
+      "title": "Kartu Guru & Tendik — MA Nur Muhammad",
+      "headings": [
+        "H1: Kartu Guru & Tendik"
+      ],
+      "navigation": [],
+      "links": [],
+      "forms": [],
+      "buttons": [
+        "Cetak"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P011_GURU_dashboard-print-cards-teachers.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P012",
+      "role": "GURU",
+      "requested_url": "http://localhost/dashboard/lesson-sessions?filters[today][isActive]=true",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/lesson-sessions?filters[today][isActive]=true",
+      "redirected": false,
+      "title": "Pertemuan - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Pertemuan",
+        "H2: No Pertemuan"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/lesson-sessions?filters[today][isActive]=true#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Nilai",
+          "href": "http://localhost/dashboard/grades"
+        },
+        {
+          "text": "Kalender Akademik",
+          "href": "http://localhost/dashboard/school-calendars"
+        },
+        {
+          "text": "Jadwal Pelajaran",
+          "href": "http://localhost/dashboard/schedules"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        },
+        {
+          "text": "Presensi Siswa",
+          "href": "http://localhost/dashboard/attendances"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/teacher-qr-card"
+        },
+        {
+          "text": "Pertemuan",
+          "href": "http://localhost/dashboard/lesson-sessions"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "1",
+        "Remove filter",
+        "TANGGAL"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "TANGGAL",
+            "JAM",
+            "MATA PELAJARAN",
+            "KELAS",
+            "GURU",
+            "STATUS",
+            "PRESENSI"
+          ],
+          "row_count": 0
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P012_GURU_dashboard-lesson-sessions.png",
+      "console_errors": [],
+      "failed_requests": []
+    }
+  ]
+}

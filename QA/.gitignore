@@ -1,0 +1,9 @@
+node_modules/
+.env
+auth/
+results/
+logs/
+archive/
+OPENCODE.txt
+# Hasil di bawah boleh di-commit jika tim menyetujui:
+# discovery/  screenshots/  reports/

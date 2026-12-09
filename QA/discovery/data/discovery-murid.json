@@ -1,0 +1,735 @@
+{
+  "generated_at": "2026-12-09T07:21:39.892Z",
+  "base_url": "http://localhost",
+  "role": "MURID",
+  "method": "Playwright read-only crawler (link traversal, tanpa submit form)",
+  "max_pages": 40,
+  "skip_patterns": [
+    "logout",
+    "keluar",
+    "delete",
+    "hapus",
+    "destroy",
+    "remove"
+  ],
+  "unvisited_in_queue": [],
+  "pages": [
+    {
+      "page_id": "P001",
+      "role": "MURID",
+      "requested_url": "http://localhost/dashboard",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard",
+      "redirected": false,
+      "title": "Beranda - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Beranda",
+        "H2: Selamat siang, Budi",
+        "H2: Jadwal Hari Ini",
+        "H3: Tidak ada pelajaran hari ini",
+        "H2: Nilai Terbaru"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Jadwal Saya",
+          "href": "http://localhost/dashboard/my-schedule"
+        },
+        {
+          "text": "Nilai Saya",
+          "href": "http://localhost/dashboard/my-grades"
+        },
+        {
+          "text": "Presensi Saya",
+          "href": "http://localhost/dashboard/my-attendance"
+        },
+        {
+          "text": "Surat Izin Saya",
+          "href": "http://localhost/dashboard/my-letters"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/my-qr-card"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Jadwal Saya",
+          "href": "http://localhost/dashboard/my-schedule"
+        },
+        {
+          "text": "Nilai Saya",
+          "href": "http://localhost/dashboard/my-grades"
+        },
+        {
+          "text": "Presensi Saya",
+          "href": "http://localhost/dashboard/my-attendance"
+        },
+        {
+          "text": "Surat Izin Saya",
+          "href": "http://localhost/dashboard/my-letters"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/my-qr-card"
+        },
+        {
+          "text": "Jadwal saya",
+          "href": "http://localhost/dashboard/my-schedule"
+        },
+        {
+          "text": "Presensi saya",
+          "href": "http://localhost/dashboard/my-attendance"
+        },
+        {
+          "text": "Nilai saya",
+          "href": "http://localhost/dashboard/my-grades"
+        },
+        {
+          "text": "Kartu QR saya",
+          "href": "http://localhost/dashboard/my-qr-card"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [],
+      "tables": [
+        {
+          "headers": [
+            "JAM",
+            "MATA PELAJARAN",
+            "GURU",
+            "PRESENSI SAYA"
+          ],
+          "row_count": 0
+        },
+        {
+          "headers": [
+            "MATA PELAJARAN",
+            "JENIS",
+            "PENILAIAN",
+            "NILAI"
+          ],
+          "row_count": 4
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P001_MURID_dashboard.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P002",
+      "role": "MURID",
+      "requested_url": "http://localhost/dashboard/my-schedule",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/my-schedule",
+      "redirected": false,
+      "title": "Jadwal Saya - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Jadwal Saya"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Jadwal Saya",
+          "href": "http://localhost/dashboard/my-schedule"
+        },
+        {
+          "text": "Nilai Saya",
+          "href": "http://localhost/dashboard/my-grades"
+        },
+        {
+          "text": "Presensi Saya",
+          "href": "http://localhost/dashboard/my-attendance"
+        },
+        {
+          "text": "Surat Izin Saya",
+          "href": "http://localhost/dashboard/my-letters"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/my-qr-card"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/my-schedule#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Jadwal Saya",
+          "href": "http://localhost/dashboard/my-schedule"
+        },
+        {
+          "text": "Nilai Saya",
+          "href": "http://localhost/dashboard/my-grades"
+        },
+        {
+          "text": "Presensi Saya",
+          "href": "http://localhost/dashboard/my-attendance"
+        },
+        {
+          "text": "Surat Izin Saya",
+          "href": "http://localhost/dashboard/my-letters"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/my-qr-card"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "0"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "HARI",
+            "JAM",
+            "MATA PELAJARAN",
+            "GURU",
+            "SEMESTER"
+          ],
+          "row_count": 3
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P002_MURID_dashboard-my-schedule.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P003",
+      "role": "MURID",
+      "requested_url": "http://localhost/dashboard/my-grades",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/my-grades",
+      "redirected": false,
+      "title": "Nilai Saya - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Nilai Saya"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Jadwal Saya",
+          "href": "http://localhost/dashboard/my-schedule"
+        },
+        {
+          "text": "Nilai Saya",
+          "href": "http://localhost/dashboard/my-grades"
+        },
+        {
+          "text": "Presensi Saya",
+          "href": "http://localhost/dashboard/my-attendance"
+        },
+        {
+          "text": "Surat Izin Saya",
+          "href": "http://localhost/dashboard/my-letters"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/my-qr-card"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/my-grades#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Jadwal Saya",
+          "href": "http://localhost/dashboard/my-schedule"
+        },
+        {
+          "text": "Nilai Saya",
+          "href": "http://localhost/dashboard/my-grades"
+        },
+        {
+          "text": "Presensi Saya",
+          "href": "http://localhost/dashboard/my-attendance"
+        },
+        {
+          "text": "Surat Izin Saya",
+          "href": "http://localhost/dashboard/my-letters"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/my-qr-card"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "0"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "MATA PELAJARAN",
+            "JENIS",
+            "PENILAIAN",
+            "NILAI",
+            "Summary"
+          ],
+          "row_count": 5
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P003_MURID_dashboard-my-grades.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P004",
+      "role": "MURID",
+      "requested_url": "http://localhost/dashboard/my-attendance",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/my-attendance",
+      "redirected": false,
+      "title": "Presensi Saya - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Presensi Saya"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Jadwal Saya",
+          "href": "http://localhost/dashboard/my-schedule"
+        },
+        {
+          "text": "Nilai Saya",
+          "href": "http://localhost/dashboard/my-grades"
+        },
+        {
+          "text": "Presensi Saya",
+          "href": "http://localhost/dashboard/my-attendance"
+        },
+        {
+          "text": "Surat Izin Saya",
+          "href": "http://localhost/dashboard/my-letters"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/my-qr-card"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/my-attendance#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Jadwal Saya",
+          "href": "http://localhost/dashboard/my-schedule"
+        },
+        {
+          "text": "Nilai Saya",
+          "href": "http://localhost/dashboard/my-grades"
+        },
+        {
+          "text": "Presensi Saya",
+          "href": "http://localhost/dashboard/my-attendance"
+        },
+        {
+          "text": "Surat Izin Saya",
+          "href": "http://localhost/dashboard/my-letters"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/my-qr-card"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "0"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "TANGGAL",
+            "MATA PELAJARAN",
+            "JAM",
+            "STATUS",
+            "WAKTU SCAN"
+          ],
+          "row_count": 2
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P004_MURID_dashboard-my-attendance.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P005",
+      "role": "MURID",
+      "requested_url": "http://localhost/dashboard/my-letters",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/my-letters",
+      "redirected": false,
+      "title": "Surat Izin & Sakit Saya - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Surat Izin & Sakit Saya",
+        "H2: Belum ada pengajuan surat"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Jadwal Saya",
+          "href": "http://localhost/dashboard/my-schedule"
+        },
+        {
+          "text": "Nilai Saya",
+          "href": "http://localhost/dashboard/my-grades"
+        },
+        {
+          "text": "Presensi Saya",
+          "href": "http://localhost/dashboard/my-attendance"
+        },
+        {
+          "text": "Surat Izin Saya",
+          "href": "http://localhost/dashboard/my-letters"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/my-qr-card"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/my-letters#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Jadwal Saya",
+          "href": "http://localhost/dashboard/my-schedule"
+        },
+        {
+          "text": "Nilai Saya",
+          "href": "http://localhost/dashboard/my-grades"
+        },
+        {
+          "text": "Presensi Saya",
+          "href": "http://localhost/dashboard/my-attendance"
+        },
+        {
+          "text": "Surat Izin Saya",
+          "href": "http://localhost/dashboard/my-letters"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/my-qr-card"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [
+        "Ajukan Surat"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "DIAJUKAN",
+            "JENIS",
+            "ALASAN",
+            "STATUS"
+          ],
+          "row_count": 0
+        }
+      ],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P005_MURID_dashboard-my-letters.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P006",
+      "role": "MURID",
+      "requested_url": "http://localhost/dashboard/my-qr-card",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/my-qr-card",
+      "redirected": false,
+      "title": "Kartu QR Saya - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Kartu QR Saya"
+      ],
+      "navigation": [
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Jadwal Saya",
+          "href": "http://localhost/dashboard/my-schedule"
+        },
+        {
+          "text": "Nilai Saya",
+          "href": "http://localhost/dashboard/my-grades"
+        },
+        {
+          "text": "Presensi Saya",
+          "href": "http://localhost/dashboard/my-attendance"
+        },
+        {
+          "text": "Surat Izin Saya",
+          "href": "http://localhost/dashboard/my-letters"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/my-qr-card"
+        },
+        {
+          "text": "Cetak Kartu",
+          "href": "http://localhost/dashboard/print/cards/students?ids=1"
+        }
+      ],
+      "links": [
+        {
+          "text": "Skip to content",
+          "href": "http://localhost/dashboard/my-qr-card#fi-main-content"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "SIAKAD MA Nur Muhammad Jombang",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Jadwal Saya",
+          "href": "http://localhost/dashboard/my-schedule"
+        },
+        {
+          "text": "Nilai Saya",
+          "href": "http://localhost/dashboard/my-grades"
+        },
+        {
+          "text": "Presensi Saya",
+          "href": "http://localhost/dashboard/my-attendance"
+        },
+        {
+          "text": "Surat Izin Saya",
+          "href": "http://localhost/dashboard/my-letters"
+        },
+        {
+          "text": "Kartu QR Saya",
+          "href": "http://localhost/dashboard/my-qr-card"
+        },
+        {
+          "text": "Cetak Kartu",
+          "href": "http://localhost/dashboard/print/cards/students?ids=1"
+        }
+      ],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": null,
+          "method": "POST",
+          "action": "http://localhost/dashboard/logout",
+          "fields": [],
+          "buttons": [
+            "Sign out"
+          ]
+        }
+      ],
+      "buttons": [],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P006_MURID_dashboard-my-qr-card.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P007",
+      "role": "MURID",
+      "requested_url": "http://localhost/dashboard/print/cards/students?ids=1",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/print/cards/students?ids=1",
+      "redirected": false,
+      "title": "Kartu Pelajar — MA Nur Muhammad",
+      "headings": [
+        "H1: Kartu Pelajar"
+      ],
+      "navigation": [],
+      "links": [],
+      "forms": [],
+      "buttons": [
+        "Cetak"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P007_MURID_dashboard-print-cards-students.png",
+      "console_errors": [],
+      "failed_requests": []
+    }
+  ]
+}

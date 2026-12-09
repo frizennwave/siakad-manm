@@ -5,6 +5,7 @@ namespace App\Filament\Dashboard\Resources\Teachers\Pages;
 use App\Filament\Dashboard\Resources\Teachers\TeacherResource;
 use App\Models\Teacher;
 use App\Models\User;
+use App\Services\QrTokenService;
 use Filament\Actions\CreateAction;
 use Filament\Resources\Pages\ManageRecords;
 use Illuminate\Database\Eloquent\Model;
@@ -32,11 +33,18 @@ class ManageTeachers extends ManageRecords
 
                         // $user->sendEmailVerificationNotification();
 
-                        return Teacher::create([
+                        $teacher = Teacher::create([
                             'user_id' => $user->id,
+                            'nip' => $data['nip'] ?: null,
                             'position' => $data['position'],
+                            'gender' => $data['gender'] ?? null,
+                            'address' => $data['address'] ?? null,
                             'status' => $data['status'],
                         ]);
+
+                        app(QrTokenService::class)->ensureForTeacher($teacher);
+
+                        return $teacher;
                     });
                 }),
         ];

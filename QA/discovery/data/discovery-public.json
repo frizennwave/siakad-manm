@@ -1,0 +1,232 @@
+{
+  "generated_at": "2026-12-09T07:23:47.389Z",
+  "base_url": "http://localhost",
+  "role": "PUBLIC",
+  "method": "Playwright read-only crawler (link traversal, tanpa submit form)",
+  "max_pages": 30,
+  "skip_patterns": [
+    "logout",
+    "keluar",
+    "delete",
+    "hapus",
+    "destroy",
+    "remove"
+  ],
+  "unvisited_in_queue": [],
+  "pages": [
+    {
+      "page_id": "P001",
+      "role": "PUBLIC",
+      "requested_url": "http://localhost/",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/",
+      "redirected": false,
+      "title": "Madrasah Aliyah Nur Muhammad — Mojoagung, Jombang",
+      "headings": [
+        "H1: Madrasah Aliyah Nur Muhammad",
+        "H2: Mengenal MA Nur Muhammad",
+        "H3: Beriman",
+        "H3: Berilmu",
+        "H3: Berakhlak",
+        "H2: Pilihan program di madrasah kami",
+        "H2: Sistem Informasi Akademik terpadu",
+        "H3: Presensi QR Code",
+        "H3: Jadwal & Pertemuan",
+        "H3: Penilaian",
+        "H3: Surat Izin & Sakit Digital",
+        "H2: Hubungi kami"
+      ],
+      "navigation": [
+        {
+          "text": "MA NUR MUHAMMAD Mojoagung, Jombang",
+          "href": "#beranda"
+        },
+        {
+          "text": "Beranda",
+          "href": "#beranda"
+        },
+        {
+          "text": "Tentang",
+          "href": "#tentang"
+        },
+        {
+          "text": "Program",
+          "href": "#program"
+        },
+        {
+          "text": "SIAKAD",
+          "href": "#siakad"
+        },
+        {
+          "text": "Kontak",
+          "href": "#kontak"
+        },
+        {
+          "text": "Masuk SIAKAD",
+          "href": "http://localhost/dashboard"
+        }
+      ],
+      "links": [
+        {
+          "text": "Lompat ke konten",
+          "href": "http://localhost/#konten"
+        },
+        {
+          "text": "MA NUR MUHAMMAD Mojoagung, Jombang",
+          "href": "http://localhost/#beranda"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/#beranda"
+        },
+        {
+          "text": "Tentang",
+          "href": "http://localhost/#tentang"
+        },
+        {
+          "text": "Program",
+          "href": "http://localhost/#program"
+        },
+        {
+          "text": "SIAKAD",
+          "href": "http://localhost/#siakad"
+        },
+        {
+          "text": "Kontak",
+          "href": "http://localhost/#kontak"
+        },
+        {
+          "text": "Masuk SIAKAD",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Beranda",
+          "href": "http://localhost/#beranda"
+        },
+        {
+          "text": "Tentang",
+          "href": "http://localhost/#tentang"
+        },
+        {
+          "text": "Program",
+          "href": "http://localhost/#program"
+        },
+        {
+          "text": "SIAKAD",
+          "href": "http://localhost/#siakad"
+        },
+        {
+          "text": "Kontak",
+          "href": "http://localhost/#kontak"
+        },
+        {
+          "text": "Masuk SIAKAD",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Masuk SIAKAD",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "Kenali Kami",
+          "href": "http://localhost/#tentang"
+        },
+        {
+          "text": "Masuk SIAKAD",
+          "href": "http://localhost/dashboard"
+        },
+        {
+          "text": "ALAMAT Dsn. Wonoayu Ds. Dukuhmojo Kec. Mojoagung Kab. Jombang",
+          "href": "https://www.google.com/maps/search/?api=1&query=Madrasah+Aliyah+Nur+Muhammad+Dsn.+Wonoayu+Ds.+Dukuhmojo+Kec.+Mojoagung+Kab.+Jombang"
+        },
+        {
+          "text": "TELEPON 0321-148-92282",
+          "href": "tel:032114892282"
+        },
+        {
+          "text": "EMAIL manurmuhammad07@gmail.com",
+          "href": "mailto:manurmuhammad07@gmail.com"
+        }
+      ],
+      "forms": [],
+      "buttons": [],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P001_PUBLIC_home.png",
+      "console_errors": [],
+      "failed_requests": []
+    },
+    {
+      "page_id": "P002",
+      "role": "PUBLIC",
+      "requested_url": "http://localhost/dashboard",
+      "discovery_status": "Discovered",
+      "http_status": 200,
+      "final_url": "http://localhost/dashboard/login",
+      "redirected": true,
+      "title": "Login - SIAKAD MA Nur Muhammad",
+      "headings": [
+        "H1: Sign in"
+      ],
+      "navigation": [],
+      "links": [],
+      "forms": [
+        {
+          "form_index": 1,
+          "id": "form",
+          "method": "GET",
+          "action": null,
+          "fields": [
+            {
+              "tag": "input",
+              "type": "email",
+              "name": null,
+              "id": "form.email",
+              "label": "Email address*",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "password",
+              "name": null,
+              "id": "form.password",
+              "label": "Password*",
+              "required": true,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            },
+            {
+              "tag": "input",
+              "type": "checkbox",
+              "name": null,
+              "id": "form.remember",
+              "label": "Remember me",
+              "required": false,
+              "maxlength": null,
+              "pattern": null,
+              "placeholder": null
+            }
+          ],
+          "buttons": [
+            "",
+            "",
+            "Sign in"
+          ]
+        }
+      ],
+      "buttons": [
+        "Sign in"
+      ],
+      "tables": [],
+      "alerts": [],
+      "screenshot": "discovery/screenshots/P002_PUBLIC_dashboard-login.png",
+      "console_errors": [],
+      "failed_requests": []
+    }
+  ]
+}
