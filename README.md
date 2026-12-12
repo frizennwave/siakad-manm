@@ -2,76 +2,127 @@
 <h1 align="center">Sistem Informasi Akademik<br>MA Nur Muhammad</h1>
 <hr>
 
-**Sistem Informasi Akademik & Presensi Terpadu (SIAKAD)** untuk Madrasah Aliyah Nur Muhammad Jombang berbasis **Web dan Mobile**.
+**Sistem Informasi Akademik & Presensi Terpadu (SIAKAD)** untuk Madrasah Aliyah Nur Muhammad, Wonoayu, Mojoagung, Jombang, berbasis **Web** (Laravel + Filament).
 
-Project ini dibuat untuk membantu pengelolaan data akademik dan presensi sekolah dalam satu sistem yang terintegrasi. Sistem memanfaatkan **QR Code** untuk mendukung proses presensi siswa, presensi guru/tenaga kependidikan, serta akses akun siswa.
+Project ini membantu pengelolaan data akademik dan presensi sekolah dalam satu sistem terintegrasi. Sistem memanfaatkan **QR Code** untuk presensi siswa, presensi guru/tenaga kependidikan, dan surat izin/sakit yang dapat dipindai.
+
+> **Status ruang lingkup:** versi saat ini adalah **aplikasi web** (dashboard admin, guru, dan siswa) beserta endpoint REST API autentikasi. Aplikasi **mobile** yang tercantum pada rancangan awal belum menjadi bagian repositori ini.
 
 ## Fitur Utama
 
-### Web Admin
-- Mengelola data siswa, guru, kelas, mata pelajaran, dan tahun ajaran.
-- Import dan export data akademik.
-- Generate QR Code untuk Kartu Tanda Pelajar.
-- Verifikasi dan penerbitan Surat Izin/Sakit dengan QR Code.
-- Presensi Guru/Tenaga Kependidikan.
+### Admin / Tata Usaha
+- Master data: tahun ajaran, jurusan, mata pelajaran, guru & tendik (beserta penugasan mengajar), siswa, kelas, dan penempatan siswa.
+- Impor data siswa dari CSV; ekspor CSV untuk nilai, presensi siswa, presensi guru/tendik, dan presensi per pertemuan.
+- Kalender akademik (hari libur) dan jadwal pelajaran dengan pencegahan jadwal bentrok.
+- Generate pertemuan otomatis dari jadwal mingguan (melewati hari libur, tanpa duplikasi).
+- Scan presensi guru/tendik (kamera atau input manual); scan setelah 07:15 dicatat terlambat.
+- Verifikasi (setujui/tolak), penerbitan, dan cetak Surat Izin/Sakit ber-QR Code.
+- Cetak kartu QR siswa dan guru; reset QR.
 
-### Mobile
-- Scan QR Code untuk presensi siswa.
-- Scan QR Code Surat Izin/Sakit.
-- Input dan pengelolaan nilai siswa.
-- Login siswa menggunakan QR Code Kartu Tanda Pelajar.
-- Melihat riwayat presensi dan nilai.
-- Multi-account switching untuk wali murid yang memiliki lebih dari satu anak.
+### Guru / Tenaga Kependidikan
+- Melihat kalender akademik dan jadwal.
+- Membuat daftar hadir dan memindai QR kartu siswa atau QR surat izin/sakit pada pertemuan yang diampu.
+- Input dan kelola nilai (Tugas, UTS, UAS; 0 sampai 100) pada penugasan miliknya.
+- Kartu QR pribadi untuk presensi guru/tendik.
+
+### Siswa / Wali Murid
+- Melihat jadwal, nilai, dan riwayat presensi sendiri.
+- Mengajukan surat izin/sakit dan memantau statusnya.
+- Kartu QR pribadi yang dapat dicetak.
+
+### Belum tersedia (rencana pengembangan)
+- Aplikasi mobile (scan presensi di perangkat, login via QR kartu, multi-account switching untuk wali murid).
+- Impor/ekspor Excel dan PDF (saat ini CSV).
+- QR guru dinamis berkedaluwarsa.
 
 ## Teknologi
 
-- Laravel
-- MySQL
-- REST API
-- Laravel Sanctum
-- Docker / Laravel Sail
-- QR Code
+| Komponen | Teknologi |
+|---|---|
+| Bahasa / Framework | PHP 8.3+, Laravel 13 |
+| Dashboard | Filament 5, Livewire 4 |
+| Hak akses | Spatie Permission, Filament Shield |
+| API | Laravel Sanctum |
+| Database | MySQL 8.4 |
+| Front-end | Vite, Tailwind CSS 4 |
+| Lingkungan | Docker / Laravel Sail |
+| Kualitas kode | Laravel Pint, PHPStan (Larastan), Pest |
+| Pengujian UI | Playwright (folder `QA/`) |
 
 ## Pengguna
 
-1. **Admin / Tata Usaha** — mengelola data dan administrasi melalui Web Admin.
-2. **Guru / Tenaga Kependidikan** — melakukan presensi dan mengelola nilai melalui aplikasi Mobile.
-3. **Siswa / Wali Murid** — melihat presensi dan informasi akademik melalui aplikasi Mobile.
+1. **Admin / Tata Usaha**: mengelola data dan administrasi.
+2. **Guru / Tenaga Kependidikan**: presensi siswa, nilai, dan kartu QR pribadi.
+3. **Siswa / Wali Murid**: melihat presensi dan informasi akademik, serta mengajukan surat.
 
----
+## Instalasi
+
+```bash
+# 1. Salin konfigurasi lingkungan
+cp .env.example .env
+
+# 2. Jalankan container (Sail), lalu pasang dependensi
+./vendor/bin/sail up -d          # atau: composer install terlebih dahulu bila vendor belum ada
+./vendor/bin/sail composer install
+./vendor/bin/sail artisan key:generate
+
+# 3. Migrasi dan data contoh
+./vendor/bin/sail artisan migrate:fresh --seed
+
+# 4. Front-end
+./vendor/bin/sail npm install
+./vendor/bin/sail npm run build
+```
+
+Aplikasi dapat diakses pada `http://localhost`, dengan dashboard di `/dashboard`. Pastikan `.env` memakai `DB_CONNECTION=mysql`.
+
+Akun contoh dibuat oleh `database/seeders/DatabaseSeeder.php`, antara lain:
+
+| Peran | Email |
+|---|---|
+| Admin | `admin@manurmuhammad.sch.id` |
+| Guru | `guru.a@manurmuhammad.sch.id` |
+| Siswa | `budi@manurmuhammad.sch.id` |
+
+Kata sandi mengikuti definisi `UserFactory`; gunakan hanya untuk pengembangan dan ganti sebelum produksi.
+
+## Pengujian dan Kualitas Kode
+
+```bash
+composer lint        # format kode (Pint)
+composer types:check # analisis statis (PHPStan)
+composer test        # Pint --test, PHPStan, dan php artisan test
+```
+
+CI (GitHub Actions) menjalankan pemeriksaan yang sama. Test otomatis Pest berada di `tests/Feature`.
+
+**Pengujian antarmuka (QA, Playwright)** berada di folder [`QA`](./QA). Hasil terakhir (9 Desember 2026): dari 71 test case terdaftar, 17 dieksekusi dengan **13 Pass** dan **4 Fail**; keempat Fail dianalisis sebagai kesalahan skrip uji/kendala eksekusi, bukan bug aplikasi. Cakupan eksekusi baru 23,94%, sehingga sisa test case masih perlu dijalankan. Laporan lengkap: `QA/reports/Website_QA_Testing_Report`.
 
 ## Screenshot
 
-Screenshot hasil implementasi sistem dapat dilihat pada bagian berikut.
 Initial Project
 ![initial-project](./docs/images/initial-project.png)
+
+Screenshot hasil implementasi per fitur tersedia pada laporan dokumentasi aplikasi dan pada `QA/discovery/screenshots`.
 
 ---
 
 ## Kendala & Solusi
 
-Selama proses pengembangan, beberapa kendala dan solusi yang ditemukan dapat dicatat pada bagian ini.
-
 | Kendala | Solusi |
 |---|---|
-| Proses presensi manual berpotensi menyebabkan kesalahan dan manipulasi data | Menggunakan presensi berbasis QR Code dengan alur scan |
-| Data akademik dan presensi perlu dikelola dalam satu sistem | Mengintegrasikan Web Admin, Mobile, REST API, dan PostgreSQL |
-| Wali murid dapat memiliki lebih dari satu akun siswa | Menyediakan fitur Multi-Account Switching |
-| QR Code perlu mencegah pemalsuan | Data QR Code dirancang menggunakan mekanisme enkripsi dan secret key |
+| Presensi manual berpotensi menyebabkan kesalahan dan manipulasi data | Presensi berbasis QR Code dengan alur scan terpusat pada satu service (`AttendanceScanService`) |
+| Data akademik dan presensi perlu dikelola dalam satu sistem | Satu dashboard Filament dengan basis data MySQL dan hak akses per peran |
+| Siswa tidak boleh berada di dua kelas aktif sekaligus | Kolom virtual `active_marker` dengan indeks unik pada `student_enrollments` |
+| Jadwal guru/kelas dapat bentrok | Validasi bentrok saat menyimpan jadwal (`Schedule::findConflict`) |
+| Surat izin/sakit perlu dapat diverifikasi keasliannya | Token QR berawalan `ABS-` yang hanya berlaku bila surat berstatus terbit dan belum kedaluwarsa (3 hari) |
+| QR Code perlu mencegah pemalsuan | Token acak unik per siswa, guru, dan surat; token dapat di-reset |
 
 ---
 
 ## Dokumen Pendukung
 
-Dokumen pendukung project tersedia di dalam folder [`docs`](./docs).
-
-Folder tersebut digunakan untuk menyimpan dokumen yang berkaitan dengan perancangan dan pengembangan sistem, seperti:
-
-- Requirement / kebutuhan sistem
-- Use Case
-- Dokumentasi perancangan
-- Screenshot hasil implementasi
-- Dokumen pendukung lainnya
+Dokumen pendukung tersedia di folder [`docs`](./docs) (proposal, use case, activity, sequence, dan class diagram, LKP, serta screenshot) dan [`QA`](./QA) (discovery, skrip uji, bukti, dan laporan pengujian).
 
 ---
 
